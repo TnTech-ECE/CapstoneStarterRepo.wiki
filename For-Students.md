@@ -1,5 +1,11 @@
 ## Signoff Tips
 
+### 3rd Party Buildable
+
+Every signoff must be include a schematic which is detailed to the point that it could be given to a 3rd party which was otherwise unfamiliar with the project for assembly. 
+
+For detail design to be considered complete, the set of schematics must fully allow the project to be implemented. If any piece of the system is not yet 3rd party buildable, then the detail design is not yet complete.
+
 ### Power Systems
 
 1. The current on the load side of a voltage regulator or switching power supply is not equal to the current on the supply side.
