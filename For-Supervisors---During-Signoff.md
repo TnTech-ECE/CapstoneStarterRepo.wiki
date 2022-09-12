@@ -24,3 +24,10 @@ If a buildable schematic is submitted for a design with the complete specs clear
 A common mistake made by teams is to treat each individual component as a subsystem. However, this is not generally acceptable. There are cases where this can make sense but only if they have identified a single component that truly does provide all the responsibilities of a subsystem defined in their conceptual design.
 
 Treating components as subsystems wastes the time of the faculty member and makes the analysis trivial.
+
+
+##### What not to do
+Do not attempt to make sure that the design will work. By requiring the students to analyze the designs and holding them to a high standard, the probability that the design will work is greatly improved. However, it is likely that the design will still not work. This is good. Students will learn even more by having some success and some failure. When they have analyzed something and expect it to work, they will develop a deeper understanding still by having to analyze why they were wrong. Further, it provides an opportunity for the students to improve the design (which is an important part of the engineering process). 
+
+Faculty supervisors should provide a high level of critical input into the specification and analysis of a designed system, and to recommend improvements to the design. However, it is not the faculty members role or responsibility to ensure that the design will work. 
+
