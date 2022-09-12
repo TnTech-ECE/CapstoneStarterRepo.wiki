@@ -1,6 +1,10 @@
 ## Big Picture 
 
-During the project proposal, students are gathering expectations from stakeholders and developing a comprehensive view of the scope. The scope will ultimately take the form of a set of "shall" statements.
+During the project proposal, students are gathering expectations from stakeholders and developing a comprehensive view of the scope. The scope will ultimately take the form of a set of "shall" statements. With the scope in mind students are performing a literature review and identifying standards, broader impacts, and ethical considerations. They then attempt to characterize the resources involved and establish the feasibility of the project. The team will then compile this into a project proposal in IEEE format and submit. 
+
+Students will receive feedback from the supervisor and coordinator and have the opportunity to address the problems to receive up to half of the credit back. The final submission which addresses the written feedback from the supervisor and coordinator will be considered the accepted project proposal. Thus the scope and expectations should be finalized in the revised proposal. 
+
+Expectations may be revised if the initial expectations are found to be inappropriate. However, in general, the expectations and scope in the final version of the proposal are considered binding. 
 
 ## How to support the students
 
