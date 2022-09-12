@@ -17,15 +17,16 @@ Some teams will attempt to "low ball" the scope. That is, they try to set the ex
 
 More often, teams will have great ambition that exceeds what is realistically possible. This problem often coincides with a vague project. ie. solve world hunger. Here, it is the role of the faculty supervisor to push the team to think about the project more critically to arrive at a well defined project with an appropriate scope. 
 
+
+#### Project Proposal
+
+The faculty supervisor provides key feedback (outlined in the grading rubric for the proposal) on the project proposal. The faculty supervisor is a stakeholder in the project with expectations that the project will be completely designed to a third party buildable state within the time given. It is important to encourage the students to adjust the scope to be feasible, interesting to them as a team, and meet the "customer" expectations. Further, it is important to suggest ideas, methods, technologies, considerations (like potential unintentional consequences, legal, or ethical concerns) based on the supervisor's experience. 
+
 #### Conceptual Design
 
 During the conceptual design phase, the team will begin to decompose the project into subsystems and identify areas of risk (subsystems in which they have lower confidence).  The team will also begin to construct a timeline of how to proceed with the project. 
 
 The faculty mentor should evaluate whether the planned system is well defined and appropriate. With well defined and appropriate meaning the team has developed a concept and plan for the coming design which is easily understood by the mentor and that what they intend *could* (in the opinion of the mentor) meet the objective.
-
-#### Project Proposal
-
-The faculty supervisor provides key feedback (outlined in the grading rubric for the proposal) on the project proposal. The faculty supervisor is a stakeholder in the project with expectations that the project will be completely designed to a third party buildable state within the time given. It is important to encourage the students to adjust the scope to be feasible, interesting to them as a team, and meet the "customer" expectations. Further, it is important to suggest ideas, methods, technologies, considerations (like potential unintentional consequences, legal, or ethical concerns) based on the supervisor's experience. 
 
 #### Detail Design and Signoff 
 
@@ -35,11 +36,6 @@ During the detail design phase of the project, team members will begin working o
 What engineers learn in their discipline is not without purpose. When they begin to work for an engineering firm, the firm will expect that the engineer will be able to design and analyze those designs (with some help and guidance by other more senior engineers). This ensures that money is not wasted on designs that were doomed from the start (lowers the risk incurred by the firm).
 
 Similarly, by requiring that students analyze the designs in this manner, they will identify many of the problems early. And they will learn how to apply course material in a realistic context. 
-
-##### What not to do
-Do not attempt to make sure that the design will work. By requiring the students to analyze the designs and holding them to a high standard, the probability that the design will work is greatly improved. However, it is likely that the design will still not work. This is good. Students will learn even more by having some success and some failure. When they have analyzed something and expect it to work, they will develop a deeper understanding still by having to analyze why they were wrong. Further, it provides an opportunity for the students to improve the design (which is an important part of the engineering process). 
-
-Faculty supervisors should provide a high level of critical input into the specification and analysis of a designed system, and to recommend improvements to the design. However, it is not the faculty members role or responsibility to ensure that the design will work. 
 
 #### Prototype 
 When the students have completed the design and have built the minimally functional prototype, they are to demonstrate the prototype via video to the faculty supervisor. A minimally functional prototype integrates all the subsystems and components but with diminished functionality. The functionality should be relevant to the purpose. ie. a gps connected to a microcontroller that is sending garbage data is minimally functional while a gps and microcontroller that blinks a light is not.
