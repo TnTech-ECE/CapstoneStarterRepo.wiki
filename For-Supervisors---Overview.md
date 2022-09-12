@@ -31,33 +31,6 @@ The faculty supervisor provides key feedback (outlined in the grading rubric for
 
 During the detail design phase of the project, team members will begin working on producing schematics for each of the subsystems that were described in the conceptual design. For each of the subsystems, the team must write a signoff document and submit it to their faculty supervisor. 
 
-Essentially, the signoff document will inform the faculty mentor of the complete expectations (specs) the team has for what the subsystem will do. A *buildable* schematic will be included. The design will have been relevantly analysed using principles of electrical engineering (or physics et al as appropriate) to show that the design should meet the expectations. A BOM will be included in the signoff which includes all components that will be used.
-
-##### Reasons to not sign off
-
-- if the specs are vague
-- if the specs are incomplete in the opinion of the faculty member (the supervisor is the subject matter expert, so if they feel the specs are incomplete, they are)
-  
-- if the schematics are not appropriate (circuits require circuit diagrams of some variety, mechanical systems require 3d models, etc)
-- if the schematics are not detailed enough to be buildable by a 3rd party
-  
-- if the analysis does not substantiate that all the specs will be met
-- if the analysis fails to consider important aspects of the system (ie. a power bus which has been analyzed to ensure that it provides the appropriate current and voltage but the noise from switching power supplies and motors et al has not been analyzed to verify that it is within the specs set by the components connected to the power bus)
-- if the analysis is inappropriate. ie. an analysis has been performed to substantiate that the specs are met, but the analysis was done incorrectly or the wrong analysis was used. 
-  
-- if specs are assumed to be met without clear analytical reasoning. (this happens often with evaluating the analog to digital conversion resolution or the sampling rate of sensors. students often know that sensors should sample at the nyquist rate, but they have difficulty knowing how to calculate the nyquist rate in more abstract scenarios. ie. if attempting to measure the acceleration experienced by a cyclist, what is the nyquist rate of the signal?)
-  
-- if the BOM is not given with all components and prices (sometimes students will choose inappropriate components. If you happen to see an inductor that costs $75 without a good reason, this should not be allowed.)
-
-##### When to signoff
-If a buildable schematic is submitted for a design with the complete specs clearly given and shown to be met based on clear and convincing analysis of the design. And, if the BOM looks appropriate. 
-
-##### Other things to look for
-A common mistake made by teams is to treat each individual component as a subsystem. However, this is not generally acceptable. There are cases where this can make sense but only if they have identified a single component that truly does provide all the responsibilities of a subsystem defined in their conceptual design.
-
-Treating components as subsystems wastes the time of the faculty member and makes the analysis trivial.
-
-
 ##### The purpose
 What engineers learn in their discipline is not without purpose. When they begin to work for an engineering firm, the firm will expect that the engineer will be able to design and analyze those designs (with some help and guidance by other more senior engineers). This ensures that money is not wasted on designs that were doomed from the start (lowers the risk incurred by the firm).
 
