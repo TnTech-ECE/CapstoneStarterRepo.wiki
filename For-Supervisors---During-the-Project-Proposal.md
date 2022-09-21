@@ -33,9 +33,9 @@ During the weekly meetings with students the goal is for the supervisor to under
 Please leave students comments specific comments in the proposal which lead to the evaluation of each of these items.
 
 
-
-<table style="font-size: 4px">
+<table>
     <tr>
+        <td></td>
         <td>Expectation</td>
         <td>Does this proposal clearly state the objective/problem? (supervisor) (+7 max)</td>
         <td>Does this proposal sufficiently discuss the background information necessary to understand any and all objectives, specifications, constraints, context, desired outcomes, and measures of success? (supervisor) (+10 max)</td>
@@ -43,7 +43,6 @@ Please leave students comments specific comments in the proposal which lead to t
         <td>Does the proposal significantly discuss existing solutions and relevant literature? (supervisor) (+7 max)</td>
         <td>Does the proposal develop appropriate measures of success that are justified based on the constraints? (supervisor) (+7 max)</td>
         <td>Does the project proposal work together to establish that the project (objective, background, desired outcomes, measures of success, required resources, timeline, feasibility, and broader impacts) is worth undertaking and that they are the right group to undertake the project? (supervisor) (+7 max)</td>
-        <td></td>
     </tr>
     <tr>
         <td>Rubric</td>
