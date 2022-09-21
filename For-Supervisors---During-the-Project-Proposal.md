@@ -32,7 +32,7 @@ During the weekly meetings with students the goal is for the supervisor to under
 
 Please leave students comments specific comments in the proposal which lead to the evaluation of each of these items.
 
-
+<font size="2" face="Courier New" >
 <table>
     <tr>
         <td></td>
