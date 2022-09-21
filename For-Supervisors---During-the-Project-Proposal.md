@@ -36,8 +36,7 @@ If a student exhibits traits of 2 adjacent categories, consider this to be a hal
 
 <table>
     <tr>
-        <td></td>
-        <td>Expectation</td>
+        <td>Rubric</td>
         <td>Does this proposal clearly state the objective/problem? (supervisor) (+7 max)</td>
         <td>Does this proposal sufficiently discuss the background information necessary to understand any and all objectives, specifications, constraints, context, desired outcomes, and measures of success? (supervisor) (+10 max)</td>
         <td>Does this proposal clearly formulate and consider all constraints arising from stakeholders, standards, and broader considerations? (supervisor) (+10 max)</td>
@@ -46,7 +45,6 @@ If a student exhibits traits of 2 adjacent categories, consider this to be a hal
         <td>Does the project proposal work together to establish that the project (objective, background, desired outcomes, measures of success, required resources, timeline, feasibility, and broader impacts) is worth undertaking and that they are the right group to undertake the project? (supervisor) (+7 max)</td>
     </tr>
     <tr>
-        <td>Rubric</td>
         <td>(up to 20% of points)</td>
         <td>The objective must be searched for because it was not clearly stated.</td>
         <td>The background information is trivial or does not exist. No references are used.</td>
@@ -56,7 +54,6 @@ If a student exhibits traits of 2 adjacent categories, consider this to be a hal
         <td>I would not allow this project to proceed due to multiple major concerns.</td>
     </tr>
     <tr>
-        <td></td>
         <td>(up to 40% of points)</td>
         <td>The objective is stated in loose terms with little to no specification.</td>
         <td>The background information exists but it may be scattered or misused. The discussion may lack structure. Few references are used.</td>
@@ -66,7 +63,6 @@ If a student exhibits traits of 2 adjacent categories, consider this to be a hal
         <td>I would not allow this project to proceed due to some limited concerns.</td>
     </tr>
     <tr>
-        <td></td>
         <td>Acceptable (up to 60% of points)</td>
         <td>The objective is clearly stated with sufficient specification.</td>
         <td>Background information is present and appropriate with some structure. Acceptable citations. Some citations are missing for assumptions.</td>
@@ -76,7 +72,6 @@ If a student exhibits traits of 2 adjacent categories, consider this to be a hal
         <td>The project seems to be feasible and (in general) a good idea. However, I have concerns about the preparedness of the team represented by the proposal.</td>
     </tr>
     <tr>
-        <td></td>
         <td>Good (up to 80% of points)</td>
         <td>The level of specification is such that constraints could be easily measured.</td>
         <td>Structured and well cited background information. Most assumptions are based on background research.</td>
@@ -86,7 +81,6 @@ If a student exhibits traits of 2 adjacent categories, consider this to be a hal
         <td>I am convinced that the project is worthwhile, feasible, and the team is prepared to move forward.</td>
     </tr>
     <tr>
-        <td></td>
         <td>Exceptional (up to 100% of points)</td>
         <td>Any notable professionalism and well placed effort beyond good.</td>
         <td>Any notable professionalism and well placed effort beyond good.</td>
