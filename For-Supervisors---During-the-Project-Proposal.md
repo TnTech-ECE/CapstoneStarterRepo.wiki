@@ -32,6 +32,8 @@ During the weekly meetings with students the goal is for the supervisor to under
 
 Please leave students comments specific comments in the proposal which lead to the evaluation of each of these items.
 
+If a student exhibits traits of 2 adjacent categories, consider this to be a half. ie. If a student has characteristics of both acceptable and good, then they should receive up to 70% of the available credit for the item.
+
 <font size="2" face="Courier New" >
 <table>
     <tr>
