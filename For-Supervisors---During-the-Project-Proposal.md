@@ -32,7 +32,7 @@ During the weekly meetings with students the goal is for the supervisor to under
 
 Please leave students comments specific comments in the proposal which lead to the evaluation of each of these items.
 
-
+<span style="font-size:4em;">
   | Expectation | Does this proposal clearly state the objective/problem? (supervisor) (+7 max) | Does this proposal sufficiently discuss the background information necessary to understand any and all objectives, specifications, constraints, context, desired outcomes, and measures of success? (supervisor) (+10 max) | Does this proposal clearly formulate and consider all constraints arising from stakeholders, standards, and broader considerations? (supervisor) (+10 max) | Does the proposal significantly discuss existing solutions and relevant literature? (supervisor) (+7 max) | Does the proposal develop appropriate measures of success that are justified based on the constraints? (supervisor) (+7 max) | Does the project proposal work together to establish that the project (objective, background, desired outcomes, measures of success, required resources, timeline, feasibility, and broader impacts) is worth undertaking and that they are the right group to undertake the project? (supervisor) (+7 max)
 -- | -- | -- | -- | -- | -- | -- | --
 Rubric | (up to 20% of points) | The objective must be searched for because it was not clearly stated. | The background information is trivial or does not exist. No references are used. | No (or trivially few) constraints beyond the direct objective are stated. | Literature and existing solutions were not discussed. | Measures of success aren’t specifically discussed. Or they are discussed trivially. | I would not allow this project to proceed due to multiple major concerns.
@@ -42,3 +42,4 @@ If a student exhibits traits of 2 adjacent categories, consider this to be a hal
   | Exceptional (up to 100% of points) | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good.
 
 
+</span>
