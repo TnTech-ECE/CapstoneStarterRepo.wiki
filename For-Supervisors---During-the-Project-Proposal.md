@@ -55,7 +55,7 @@ Please leave students comments specific comments in the proposal which lead to t
         <td>I would not allow this project to proceed due to multiple major concerns.</td>
     </tr>
     <tr>
-        <td>If a student exhibits traits of 2 adjacent categories, consider this to be a half. ie. If a student has characteristics of both poor and acceptable, then they should receive up to 50% of the available credit for the item.</td>
+        <td></td>
         <td>(up to 40% of points)</td>
         <td>The objective is stated in loose terms with little to no specification.</td>
         <td>The background information exists but it may be scattered or misused. The discussion may lack structure. Few references are used.</td>
