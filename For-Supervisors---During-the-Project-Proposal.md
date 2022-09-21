@@ -34,7 +34,7 @@ Please leave students comments specific comments in the proposal which lead to t
 
 
 
-<table style="font-size:4em">
+<table style="font-size: 4px">
     <tr>
         <td>Expectation</td>
         <td>Does this proposal clearly state the objective/problem? (supervisor) (+7 max)</td>
