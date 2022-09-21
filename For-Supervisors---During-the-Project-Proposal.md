@@ -34,10 +34,65 @@ Please leave students comments specific comments in the proposal which lead to t
 
 
 
-  | Expectation | Does this proposal clearly state the objective/problem? (supervisor) (+7 max) | Does this proposal sufficiently discuss the background information necessary to understand any and all objectives, specifications, constraints, context, desired outcomes, and measures of success? (supervisor) (+10 max) | Does this proposal clearly formulate and consider all constraints arising from stakeholders, standards, and broader considerations? (supervisor) (+10 max) | Does the proposal significantly discuss existing solutions and relevant literature? (supervisor) (+7 max) | Does the proposal develop appropriate measures of success that are justified based on the constraints? (supervisor) (+7 max) | Does the project proposal work together to establish that the project (objective, background, desired outcomes, measures of success, required resources, timeline, feasibility, and broader impacts) is worth undertaking and that they are the right group to undertake the project? (supervisor) (+7 max)
--- | -- | -- | -- | -- | -- | -- | --
-Rubric | (up to 20% of points) | The objective must be searched for because it was not clearly stated. | The background information is trivial or does not exist. No references are used. | No (or trivially few) constraints beyond the direct objective are stated. | Literature and existing solutions were not discussed. | Measures of success aren’t specifically discussed. Or they are discussed trivially. | I would not allow this project to proceed due to multiple major concerns.
-If a student exhibits traits of 2 adjacent categories, consider this to be a half. ie. If a student has characteristics of both poor and acceptable, then they should receive up to 50% of the available credit for the item. | (up to 40% of points) | The objective is stated in loose terms with little to no specification. | The background information exists but it may be scattered or misused. The discussion may lack structure. Few references are used. | Constraints beyond the direct objective are stated with some notable exceptions. Ie. Obvious standards are missing, or expected constraints from broader implications are missing. | Existing solutions were discussed in a manner that seems to have been an afterthought. | Imprecisely stated measures of success are present for some relevant constraints. However, there are notable exclusions. | I would not allow this project to proceed due to some limited concerns.
-  | Acceptable (up to 60% of points) | The objective is clearly stated with sufficient specification. | Background information is present and appropriate with some structure. Acceptable citations. Some citations are missing for assumptions. | Constraints beyond the direct objective are present and treated sufficiently. However, the constraints are not precise. | Existing solutions were only discussed at the top level of the project. Ie. Solutions to the entire project rather than considering solutions to sub problems. | Measures of success are somewhat precise (could be experimentally evaluated) and are appropriate to the constraints. However, there are notable omissions of constraints. | The project seems to be feasible and (in general) a good idea. However, I have concerns about the preparedness of the team represented by the proposal.
-  | Good (up to 80% of points) | The level of specification is such that constraints could be easily measured. | Structured and well cited background information. Most assumptions are based on background research. | Constraints beyond the direct objective are present sufficiently and are precise and measurable. | Solutions were discussed at the top level problem and solutions to sub problems were discussed. | Most constraints have appropriate measures of success defined with no notable omissions. The measures are relevantly precise. | I am convinced that the project is worthwhile, feasible, and the team is prepared to move forward.
-  | Exceptional (up to 100% of points) | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good. | Any notable professionalism and well placed effort beyond good.
+<table>
+    <tr>
+        <td>Expectation</td>
+        <td>Does this proposal clearly state the objective/problem? (supervisor) (+7 max)</td>
+        <td>Does this proposal sufficiently discuss the background information necessary to understand any and all objectives, specifications, constraints, context, desired outcomes, and measures of success? (supervisor) (+10 max)</td>
+        <td>Does this proposal clearly formulate and consider all constraints arising from stakeholders, standards, and broader considerations? (supervisor) (+10 max)</td>
+        <td>Does the proposal significantly discuss existing solutions and relevant literature? (supervisor) (+7 max)</td>
+        <td>Does the proposal develop appropriate measures of success that are justified based on the constraints? (supervisor) (+7 max)</td>
+        <td>Does the project proposal work together to establish that the project (objective, background, desired outcomes, measures of success, required resources, timeline, feasibility, and broader impacts) is worth undertaking and that they are the right group to undertake the project? (supervisor) (+7 max)</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Rubric</td>
+        <td>(up to 20% of points)</td>
+        <td>The objective must be searched for because it was not clearly stated.</td>
+        <td>The background information is trivial or does not exist. No references are used.</td>
+        <td>No (or trivially few) constraints beyond the direct objective are stated.</td>
+        <td>Literature and existing solutions were not discussed.</td>
+        <td>Measures of success aren’t specifically discussed. Or they are discussed trivially.</td>
+        <td>I would not allow this project to proceed due to multiple major concerns.</td>
+    </tr>
+    <tr>
+        <td>If a student exhibits traits of 2 adjacent categories, consider this to be a half. ie. If a student has characteristics of both poor and acceptable, then they should receive up to 50% of the available credit for the item.</td>
+        <td>(up to 40% of points)</td>
+        <td>The objective is stated in loose terms with little to no specification.</td>
+        <td>The background information exists but it may be scattered or misused. The discussion may lack structure. Few references are used.</td>
+        <td>Constraints beyond the direct objective are stated with some notable exceptions. Ie. Obvious standards are missing, or expected constraints from broader implications are missing.</td>
+        <td>Existing solutions were discussed in a manner that seems to have been an afterthought.</td>
+        <td>Imprecisely stated measures of success are present for some relevant constraints. However, there are notable exclusions.</td>
+        <td>I would not allow this project to proceed due to some limited concerns.</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>Acceptable (up to 60% of points)</td>
+        <td>The objective is clearly stated with sufficient specification.</td>
+        <td>Background information is present and appropriate with some structure. Acceptable citations. Some citations are missing for assumptions.</td>
+        <td>Constraints beyond the direct objective are present and treated sufficiently. However, the constraints are not precise.</td>
+        <td>Existing solutions were only discussed at the top level of the project. Ie. Solutions to the entire project rather than considering solutions to sub problems.</td>
+        <td>Measures of success are somewhat precise (could be experimentally evaluated) and are appropriate to the constraints. However, there are notable omissions of constraints.</td>
+        <td>The project seems to be feasible and (in general) a good idea. However, I have concerns about the preparedness of the team represented by the proposal.</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>Good (up to 80% of points)</td>
+        <td>The level of specification is such that constraints could be easily measured.</td>
+        <td>Structured and well cited background information. Most assumptions are based on background research.</td>
+        <td>Constraints beyond the direct objective are present sufficiently and are precise and measurable.</td>
+        <td>Solutions were discussed at the top level problem and solutions to sub problems were discussed.</td>
+        <td>Most constraints have appropriate measures of success defined with no notable omissions. The measures are relevantly precise.</td>
+        <td>I am convinced that the project is worthwhile, feasible, and the team is prepared to move forward.</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>Exceptional (up to 100% of points)</td>
+        <td>Any notable professionalism and well placed effort beyond good.</td>
+        <td>Any notable professionalism and well placed effort beyond good.</td>
+        <td>Any notable professionalism and well placed effort beyond good.</td>
+        <td>Any notable professionalism and well placed effort beyond good.</td>
+        <td>Any notable professionalism and well placed effort beyond good.</td>
+        <td>Any notable professionalism and well placed effort beyond good.</td>
+    </tr>
+</table>
