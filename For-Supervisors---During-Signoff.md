@@ -3,7 +3,7 @@ Essentially, the signoff document will inform the faculty supervisor of the comp
 
 ## Mindset
 
-The supervisor represents technical expertise and engineering experience. In industry funds aren't released until a process is completed to ensure the risk to company assets is quite low. This process typically involves having technical and stakeholder oversight before funds are released for purchasing. 
+The supervisor represents technical expertise and engineering experience. In industry, funds aren't released until a process is completed to ensure the risk to company assets is quite low. This process typically involves having technical and stakeholder oversight before funds are released for purchasing. 
 
 The team members are attempting to convince their supervisor (through appropriate application of analytical methods) that the design will work. 
 
