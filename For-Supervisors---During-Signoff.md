@@ -28,7 +28,9 @@ The team members are attempting to convince their supervisor (through appropriat
 
 The following analysis expectations are considered "common". Please be sure to impose these to ensure a similar experience is had by all students.
 
-- All sensing must be analyzed to ensure that the signal can be sampled by the system at or above the **Nyquist rate**.
+- All sensing 
+   - must be analyzed to ensure that the signal can be sampled by the system at or above the **Nyquist rate**.
+   - must be analyzed to ensure amplitude will be appropriate.
 - All power busses must be analyzed for **current, voltage, and ripple**. 
    - Often spice simulation is the best method.
    - The spice simulation needs to include the entire power circuit relevantly.
