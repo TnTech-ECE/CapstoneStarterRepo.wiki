@@ -1,5 +1,5 @@
 ## Big Picture
-Essentially, the signoff document will inform the faculty mentor of the complete expectations (specs) the team has for what the subsystem will do. A *buildable* schematic will be included. The design will have been relevantly analysed using principles of electrical engineering (or physics et al as appropriate) to show that the design should meet the expectations. A BOM will be included in the signoff which includes all components that will be used.
+Essentially, the signoff document will inform the faculty supervisor of the complete expectations (specs and constraints) the team has for what the subsystem will do. A *buildable* schematic will be included. The design will have been relevantly analysed using principles of electrical engineering (or physics et al as appropriate) to show that the design should meet the expectations. A BOM will be included in the signoff which includes all components that will be used.
 
 ## Mindset
 
@@ -9,18 +9,18 @@ The team members are attempting to convince their supervisor (through appropriat
 
 ### Reasons to not sign off
 
-- if the specs are vague
-- if the specs are incomplete in the opinion of the faculty member (the supervisor is the subject matter expert, so if they feel the specs are incomplete, they are)
+- if the specs/constraints are vague
+- if the specs/constraints are incomplete in the opinion of the faculty member (the supervisor is the subject matter expert, so if they feel the specs are incomplete, they are)
   
 - if the schematics are not appropriate (circuits require circuit diagrams of some variety, mechanical systems require 3d models, etc)
 - if the schematics are not detailed enough to be buildable by a 3rd party
   
-- if the analysis does not substantiate that all the specs will be met
+- if the analysis does not substantiate that all the specs will be met/constraints will not be violated
 - if the analysis fails to consider important aspects of the system 
    - ie. a power bus which has been analyzed to ensure that it provides the appropriate current and voltage but the ripple from switching power supplies and motors et al has not been analyzed to verify that it is within the specs set by the components connected to the power bus
 - if the analysis is inappropriate because the analysis was done incorrectly or the wrong analysis was used. 
   
-- if specs are assumed to be met without clear analytical reasoning. (this happens often with evaluating the analog to digital conversion resolution or the sampling rate of sensors. students often know that sensors should sample at the nyquist rate, but they have difficulty knowing how to calculate the nyquist rate in more abstract scenarios. ie. if attempting to measure the acceleration experienced by a cyclist, what is the nyquist rate of the signal?)
+- if specs/constraints are assumed to be met without clear analytical reasoning. (this happens often with evaluating the analog to digital conversion resolution or the sampling rate of sensors. students often know that sensors should sample at the nyquist rate, but they have difficulty knowing how to calculate the nyquist rate in more abstract scenarios. ie. if attempting to measure the acceleration experienced by a cyclist, what is the nyquist rate of the signal?)
   
 - if the BOM is not given with all components and prices (sometimes students will choose inappropriate components. If you happen to see an inductor that costs $75 without a good reason, this should not be allowed.)
 
