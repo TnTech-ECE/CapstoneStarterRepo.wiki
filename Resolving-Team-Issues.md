@@ -1,4 +1,4 @@
-## Recourse 
+## How to address issues within the team
 
 When issues within a team occur, the first action is to discuss the specific issue(s) as a team. Issues which are not immediately resolved should be reported to the course instructor and project supervisor as soon as possible. 
 
