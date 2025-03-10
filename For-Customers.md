@@ -1,23 +1,33 @@
-## Expectations for customers
+# Capstone Customer FAQ
 
-The customer for a capstone project is the party who brings the expectations regarding the objectives. They may also give additional constraints. The customer may contribute as much or as little technical input as they desire. 
+**Who is a Capstone Customer?** The capstone customer is the individual or organization defining the project and it's objectives. They communicate these objectives clearly to the student team and provide ongoing feedback to both the team and the instructor.
 
-As two bounding examples regarding the level of expectations that a customer may propose as a project:
+**What makes a good capstone project?** Good projects:
 
-The IEEE Southeast Convention robotics competition imposes the measures by which success is judged, operational environment, acceptable technologies, interface parameters, physical size constraints, powering constraints, et al. So, this level of specification represents an upper bound. 
+- Have clear and realistic objectives
 
-The lower bound would be a fuzzy description of the objective ie. an autonomous robot to inspect typical crawl spaces. 
+- Offer meaningful learning experiences
 
+- Are relevant to industry
 
-### Meeting with students
+- Align with topics the the field of electrical engineering
 
-Throughout the semester students will need to meet with the customer. These meetings consist of an ongoing discussion regarding the customer's expectations, an update from the students, and any technical input (suggested technology, methods, standards, et al) from the customer. 
+- Are achievable within a two-semester timeframe by a small team of students
 
-The students roughly follow the Nasa systems engineering handbook. The formulation stage of the project requires the students to iteratively define all stakeholder expectations in more and more precise terms. The goal is a set of "shall" statements which yield measureable design constraints. 
+- Have a development cost of no more than $2000
 
-As an example of the formulation process followed by students, "inspect a typical crawl space" can be formulated further into "build a comprehensive view of a crawlspace which includes temperature, humidity, sub-floor wood moisture content, and a complete visual image of the sub-floor in crawl spaces between 8 and 32 inches high" (level of formulation typical during project proposal). This can be further formulated to define what humidity, temperature, and wood-moisture levels shall be measureable (assuming the total range is infeasible) and with what resolution (level of formulation required during conceptual design). 
- 
+- Industry partners are encouraged to consult with the capstone instructor to establish an appropriate project scope.
 
-### Feedback
+**What is my role as a customer?** As a customer, your primary role is to guide and support students as they develop competencies and perspectives suited for engineering practice. While project success is a shared goal, it is not guaranteed. Customers often find that the capstone experience is valuable for recruiting qualified graduates, and this practice is encouraged.
 
-The customer's feedback will be integrated into the evaluation of the team's performance. 
+**Do I need to provide technical input?** Technical input from customers is encouraged and beneficial, though not mandatory. Customers should focus on defining project objectives clearly, allowing students to creatively develop their own solutions rather than specifying exactly how to complete tasks.
+
+**How much time should industry mentors expect to commit?** Industry mentors should anticipate spending approximately 1-2 hours per week, including regular meetings, ongoing communication, verbal feedback, and occasional written feedback.
+
+**How frequently do teams meet with industry mentors?** Teams typically meet with industry mentors bi-weekly throughout the semester, ensuring consistent alignment on goals and expectations.
+
+**What happens during regular meetings?** Regular meetings involve updates from students, discussions about customer expectations, and opportunities for technical input and constructive feedback from industry mentors.
+
+**Are campus visits required?** Campus visits are not required but are highly encouraged. Customers are welcome to meet students in person, particularly at the beginning for initial kickoff discussions and at the end for final presentations.
+
+**Are tours of industrial facilities required?** Facility tours are optional but recommended, as they enhance students' practical understanding of engineering environments and processes.
