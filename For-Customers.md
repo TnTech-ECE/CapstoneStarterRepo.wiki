@@ -16,7 +16,7 @@
 
 - Have a development cost of no more than $2000
 
-- Industry partners are encouraged to consult with the capstone instructor to establish an appropriate project scope.
+Industry partners are encouraged to consult with the capstone instructor to establish an appropriate project scope.
 
 **What is my role as a customer?** As a customer, your primary role is to guide and support students as they develop competencies and perspectives suited for engineering practice. While project success is a shared goal, it is not guaranteed. Customers often find that the capstone experience is valuable for recruiting qualified graduates, and this practice is encouraged.
 
