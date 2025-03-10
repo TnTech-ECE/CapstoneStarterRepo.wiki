@@ -1,6 +1,6 @@
 # Capstone Customer FAQ
 
-**Who is a Capstone Customer?** The capstone customer is the individual or organization defining the project and it's objectives. They communicate these objectives clearly to the student team and provide ongoing feedback to both the team and the instructor.
+**Who is a Capstone Customer?** The capstone customer is the individual or organization defining the project and its objectives. They communicate these objectives clearly to the student team and provide ongoing feedback to both the team and the instructor.
 
 **What makes a good capstone project?** Good projects:
 
